@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: report
+title: "Learning the Eigenvalue Knee: A Per-Interval Convolutional Neural Network for Radio Frequency Interference Detection in NISAR Level-0B Radar Data"
+authors:
+  - family-names: Liang
+    given-names: Valerie
+    affiliation: Johns Hopkins University
+abstract: >-
+  A convolutional neural network that predicts the eigenvalue knee index of each
+  coherent processing interval independently, replacing block-level thresholding
+  in the ST-EVD RFI mitigation pipeline for NISAR Level-0B radar data.
+keywords:
+  - NISAR
+  - synthetic aperture radar
+  - radio frequency interference
+  - eigenvalue decomposition
+  - convolutional neural network
+license: CC-BY-4.0
